@@ -21,3 +21,7 @@ dist
 # os
 .DS_Store
 Thumbs.db
+
+# eval clones & coverage
+evals/_clones/
+coverage/

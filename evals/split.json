@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-11-29T07:13:28.636Z",
+  "dev_repo_ids": [
+    "blog-starter",
+    "ixartz-boilerplate",
+    "leerob-site",
+    "nextjs-portfolio-starter",
+    "shadcn-next-template"
+  ],
+  "test_repo_ids": [
+    "vercel-platforms",
+    "with-typescript"
+  ],
+  "dev_routes": 24,
+  "test_routes": 11
+}

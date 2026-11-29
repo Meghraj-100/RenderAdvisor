@@ -1,0 +1,305 @@
+{
+  "generated_at": "2026-11-29T07:01:59.284Z",
+  "total_routes": 35,
+  "class_distribution": {
+    "SSR": 7,
+    "SSG": 28
+  },
+  "skipped": [
+    {
+      "id": "next-enterprise",
+      "reason": "npm install failed"
+    },
+    {
+      "id": "nextjs-subscription-payments",
+      "reason": "next build exited 1: \u001b[0m \u001b[90m 16 |\u001b[39m     getUserDetails(supabase)\u001b[33m,\u001b[39m\u001b[0m | \u001b[0m \u001b[90m 17 |\u001b[39m     getSubscription(supabase)\u001b[0m | \u001b[0m \u001b[90m 18 |\u001b[39m   ])\u001b[33m;\u001b[39m\u001b[0m"
+    },
+    {
+      "id": "app-dir-i18n-routing",
+      "reason": "dir examples/app-dir-i18n-routing not found"
+    }
+  ],
+  "repos": [
+    {
+      "repo_id": "ixartz-boilerplate",
+      "repo_url": "https://github.com/ixartz/Next-js-Boilerplate.git",
+      "repo_subdir": "",
+      "repo_sha": "0326d011d1e0aa9a39c6caacac838071d6f8c979",
+      "router": "app",
+      "label_source": "next build",
+      "routes": [
+        {
+          "route": "/[locale]/counter",
+          "label": "SSR",
+          "next_symbol": "ƒ",
+          "raw_line": "├ ƒ /[locale]/counter"
+        },
+        {
+          "route": "/[locale]/dashboard",
+          "label": "SSR",
+          "next_symbol": "ƒ",
+          "raw_line": "├ ƒ /[locale]/dashboard"
+        },
+        {
+          "route": "/[locale]/dashboard/user-profile/[[...user-profile]]",
+          "label": "SSR",
+          "next_symbol": "ƒ",
+          "raw_line": "├ ƒ /[locale]/dashboard/user-profile/[[...user-profile]]"
+        },
+        {
+          "route": "/[locale]/sign-in/[[...sign-in]]",
+          "label": "SSR",
+          "next_symbol": "ƒ",
+          "raw_line": "├ ƒ /[locale]/sign-in/[[...sign-in]]"
+        },
+        {
+          "route": "/[locale]/sign-up/[[...sign-up]]",
+          "label": "SSR",
+          "next_symbol": "ƒ",
+          "raw_line": "├ ƒ /[locale]/sign-up/[[...sign-up]]"
+        },
+        {
+          "route": "/robots.txt",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "├ ○ /robots.txt"
+        },
+        {
+          "route": "/sitemap.xml",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "└ ○ /sitemap.xml"
+        }
+      ]
+    },
+    {
+      "repo_id": "leerob-site",
+      "repo_url": "https://github.com/leerob/site.git",
+      "repo_subdir": "",
+      "repo_sha": "c9893c6bf4a53d21adf1df5bd4e0ca691a7eafc3",
+      "router": "app",
+      "label_source": "next build",
+      "routes": [
+        {
+          "route": "/",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "┌ ○ /"
+        },
+        {
+          "route": "/n/1",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "├ ○ /n/1"
+        },
+        {
+          "route": "/n/2",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "├ ○ /n/2"
+        },
+        {
+          "route": "/n/3",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "├ ○ /n/3"
+        },
+        {
+          "route": "/sitemap.xml",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "└ ○ /sitemap.xml"
+        }
+      ]
+    },
+    {
+      "repo_id": "nextjs-portfolio-starter",
+      "repo_url": "https://github.com/vercel/nextjs-portfolio-starter.git",
+      "repo_subdir": "",
+      "repo_sha": "90cfee0f74c25bb3688369a0587e435f8b8f114d",
+      "router": "pages",
+      "label_source": "next build",
+      "routes": [
+        {
+          "route": "/",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "┌ ○ / (3096 ms)                            1.8 kB          115 kB"
+        },
+        {
+          "route": "/404",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "├ ○ /404                                   180 B          84.8 kB"
+        },
+        {
+          "route": "/photos",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "├ ○ /photos (3052 ms)                      1.29 kB         114 kB"
+        },
+        {
+          "route": "/posts",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "├ ○ /posts (3101 ms)                       1.1 kB          114 kB"
+        },
+        {
+          "route": "/posts/markdown",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "├ ○ /posts/markdown (3088 ms)              2.61 kB         116 kB"
+        },
+        {
+          "route": "/posts/pages",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "├ ○ /posts/pages (3102 ms)                 5.94 kB         119 kB"
+        },
+        {
+          "route": "/tags/[tag]",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "└ ○ /tags/[tag] (3107 ms)                  1.22 kB         114 kB"
+        }
+      ]
+    },
+    {
+      "repo_id": "with-typescript",
+      "repo_url": "https://github.com/vercel/next.js.git",
+      "repo_subdir": "examples/with-typescript",
+      "repo_sha": "fd0e5c285ba34dd2819c742ed1da5aa156d3e00f",
+      "router": "pages",
+      "label_source": "next build",
+      "routes": [
+        {
+          "route": "/",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "┌ ○ /"
+        },
+        {
+          "route": "/404",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "├ ○ /404"
+        },
+        {
+          "route": "/about",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "├ ○ /about"
+        },
+        {
+          "route": "/users",
+          "label": "SSG",
+          "next_symbol": "●",
+          "raw_line": "├ ● /users"
+        },
+        {
+          "route": "/users/101",
+          "label": "SSG",
+          "next_symbol": "●",
+          "raw_line": "├ ● /users/101"
+        },
+        {
+          "route": "/users/102",
+          "label": "SSG",
+          "next_symbol": "●",
+          "raw_line": "├ ● /users/102"
+        },
+        {
+          "route": "/users/103",
+          "label": "SSG",
+          "next_symbol": "●",
+          "raw_line": "├ ● /users/103"
+        },
+        {
+          "route": "/users/104",
+          "label": "SSG",
+          "next_symbol": "●",
+          "raw_line": "└ ● /users/104"
+        }
+      ]
+    },
+    {
+      "repo_id": "blog-starter",
+      "repo_url": "https://github.com/vercel/next.js.git",
+      "repo_subdir": "examples/blog-starter",
+      "repo_sha": "fd0e5c285ba34dd2819c742ed1da5aa156d3e00f",
+      "router": "app",
+      "label_source": "next build",
+      "routes": [
+        {
+          "route": "/",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "┌ ○ /"
+        },
+        {
+          "route": "/posts/dynamic-routing",
+          "label": "SSG",
+          "next_symbol": "●",
+          "raw_line": "├ ● /posts/dynamic-routing"
+        },
+        {
+          "route": "/posts/hello-world",
+          "label": "SSG",
+          "next_symbol": "●",
+          "raw_line": "├ ● /posts/hello-world"
+        },
+        {
+          "route": "/posts/preview",
+          "label": "SSG",
+          "next_symbol": "●",
+          "raw_line": "└ ● /posts/preview"
+        }
+      ]
+    },
+    {
+      "repo_id": "shadcn-next-template",
+      "repo_url": "https://github.com/shadcn-ui/next-template.git",
+      "repo_subdir": "",
+      "repo_sha": "d117bd0fd897cfd3b0d14e8647d8fcd6341a511b",
+      "router": "app",
+      "label_source": "next build",
+      "routes": [
+        {
+          "route": "/",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "┌ ○ /                                    175 B          87.6 kB"
+        }
+      ]
+    },
+    {
+      "repo_id": "vercel-platforms",
+      "repo_url": "https://github.com/vercel/platforms.git",
+      "repo_subdir": "",
+      "repo_sha": "ec12e65709c8263dd3462c4d33261851b8a3157d",
+      "router": "app",
+      "label_source": "next build",
+      "routes": [
+        {
+          "route": "/",
+          "label": "SSG",
+          "next_symbol": "○",
+          "raw_line": "┌ ○ /"
+        },
+        {
+          "route": "/admin",
+          "label": "SSR",
+          "next_symbol": "ƒ",
+          "raw_line": "├ ƒ /admin"
+        },
+        {
+          "route": "/s/[subdomain]",
+          "label": "SSR",
+          "next_symbol": "ƒ",
+          "raw_line": "└ ƒ /s/[subdomain]"
+        }
+      ]
+    }
+  ],
+  "note": "CSR is not a label Next.js build output produces. CSR routes appear as ○ (static shell) or ƒ (dynamic). We label by what next build reports."
+}

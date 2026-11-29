@@ -1,0 +1,85 @@
+{
+  "description": "Public Next.js repos pinned to real 40-char commit SHAs for reproducible evaluation. Mix of standalone apps and Next.js examples covering Pages Router and App Router.",
+  "repos": [
+    {
+      "id": "ixartz-boilerplate",
+      "url": "https://github.com/ixartz/Next-js-Boilerplate.git",
+      "sha": "0326d011d1e0aa9a39c6caacac838071d6f8c979",
+      "subdir": "",
+      "router": "app",
+      "notes": "App Router multi-page boilerplate"
+    },
+    {
+      "id": "leerob-site",
+      "url": "https://github.com/leerob/site.git",
+      "sha": "c9893c6bf4a53d21adf1df5bd4e0ca691a7eafc3",
+      "subdir": "",
+      "router": "app",
+      "notes": "App Router personal site with MDX and dynamic routes"
+    },
+    {
+      "id": "nextjs-portfolio-starter",
+      "url": "https://github.com/vercel/nextjs-portfolio-starter.git",
+      "sha": "90cfee0f74c25bb3688369a0587e435f8b8f114d",
+      "subdir": "",
+      "router": "pages",
+      "notes": "Pages Router portfolio & blog starter"
+    },
+    {
+      "id": "with-typescript",
+      "url": "https://github.com/vercel/next.js.git",
+      "sha": "fd0e5c285ba34dd2819c742ed1da5aa156d3e00f",
+      "subdir": "examples/with-typescript",
+      "router": "pages",
+      "notes": "Pages Router TypeScript example"
+    },
+    {
+      "id": "blog-starter",
+      "url": "https://github.com/vercel/next.js.git",
+      "sha": "fd0e5c285ba34dd2819c742ed1da5aa156d3e00f",
+      "subdir": "examples/blog-starter",
+      "router": "app",
+      "notes": "Blog starter with static and dynamic post routes"
+    },
+    {
+      "id": "shadcn-next-template",
+      "url": "https://github.com/shadcn-ui/next-template.git",
+      "sha": "d117bd0fd897cfd3b0d14e8647d8fcd6341a511b",
+      "subdir": "",
+      "router": "app",
+      "notes": "App Router shadcn/ui Next.js template"
+    },
+    {
+      "id": "next-enterprise",
+      "url": "https://github.com/Blazity/next-enterprise.git",
+      "sha": "97c4f3ed6be0a5b255d0e71606c7b355138281a9",
+      "subdir": "",
+      "router": "app",
+      "notes": "Enterprise Next.js App Router boilerplate"
+    },
+    {
+      "id": "vercel-platforms",
+      "url": "https://github.com/vercel/platforms.git",
+      "sha": "ec12e65709c8263dd3462c4d33261851b8a3157d",
+      "subdir": "",
+      "router": "app",
+      "notes": "Multi-tenant Next.js App Router platform"
+    },
+    {
+      "id": "nextjs-subscription-payments",
+      "url": "https://github.com/vercel/nextjs-subscription-payments.git",
+      "sha": "bdd0813206e47e6b218d42f15a7976c8a0d3c3eb",
+      "subdir": "",
+      "router": "app",
+      "notes": "App Router SaaS subscription starter with auth/account SSR"
+    },
+    {
+      "id": "app-dir-i18n-routing",
+      "url": "https://github.com/vercel/next.js.git",
+      "sha": "fd0e5c285ba34dd2819c742ed1da5aa156d3e00f",
+      "subdir": "examples/app-dir-i18n-routing",
+      "router": "app",
+      "notes": "App Router i18n dynamic routing example"
+    }
+  ]
+}
