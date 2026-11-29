@@ -40,16 +40,19 @@ export function computeRecommendation(signals: RouteSignals): RouteRecommendatio
 
   if (isPrivateRoute) {
     // Private routes: /dashboard, /settings, /admin etc.
-    // Use CSR for low-freshness private pages (typical dashboards)
-    // Use SSR for high-freshness private pages (real-time data dashboards)
-    if (fresh >= 8) {
+    // Use SSR for high-freshness private pages OR non-interactive auth-gated Server Components
+    // Use CSR for interactive / client-rendered private dashboards
+    if (
+      fresh >= 8 ||
+      (signals.hasAuthDependency && signals.interactivityScore === 0 && signals.currentStrategy !== 'CSR')
+    ) {
       recommendedStrategy = 'SSR';
     } else {
       recommendedStrategy = 'CSR';
     }
     forced = true;
-  } else if (signals.hasAuthDependency && signals.seoScore >= 7) {
-    // Personalized public page → SSR required
+  } else if (signals.hasAuthDependency && signals.seoScore >= 5) {
+    // Personalized public/auth-gated page → SSR required
     recommendedStrategy = 'SSR';
     forced = true;
   } else if (fresh === 0 && !signals.hasAuthDependency) {

@@ -117,6 +117,20 @@ export function extractSignals(parsed: ParsedAST): RouteSignals {
     detectedPatterns.push('getStaticProps');
   }
 
+  // App Router: dynamic route segment without generateStaticParams cannot be pre-rendered at build time
+  const isDynamicRoute = routePath.includes('[');
+  const hasStaticParams =
+    parsed.exports.includes('generateStaticParams') ||
+    parsed.exports.includes('getStaticPaths') ||
+    parsed.exports.includes('getStaticProps');
+  const hasUseClient = code.includes("'use client'") || code.includes('"use client"');
+
+  if (isDynamicRoute && !hasStaticParams && !hasUseClient && dataFreshnessScore < 8) {
+    dataFreshnessScore = 8;
+    freshnessReason = 'Dynamic route without generateStaticParams/getStaticPaths requires on-demand rendering';
+    detectedPatterns.push('Dynamic route without static params');
+  }
+
   // Check if there are any fetch calls at all
   const hasFetch = code.includes('fetch(') || code.includes('fetch (');
   if (!hasFetch && dataFreshnessScore === 0 && !parsed.exports.includes('getStaticProps') && !parsed.exports.includes('getServerSideProps')) {
@@ -226,9 +240,22 @@ export function extractSignals(parsed: ParsedAST): RouteSignals {
   const totalInteractivity = hookCount + handlerCount;
   const interactivityScore = computeInteractivityScore(totalInteractivity);
 
-  // ── Signal 5: Update Frequency ──
-  const updateFrequency = 5;
-  detectedPatterns.push('Git analysis unavailable in web mode - using default update frequency score');
+  // ── Signal 5: Update Frequency (derived from route/revalidation evidence) ──
+  let updateFrequency = 3; // default low-to-moderate for static routes
+  if (dataFreshnessScore >= 9) {
+    updateFrequency = 9;
+    detectedPatterns.push('Request-time data fetching implies high update frequency');
+  } else if (revalidateMatch || exportRevalidateMatch) {
+    const revSec = parseInt((revalidateMatch || exportRevalidateMatch)![1], 10);
+    updateFrequency = revSec <= 60 ? 8 : revSec <= 3600 ? 6 : 4;
+    detectedPatterns.push(`Revalidation interval (${revSec}s) used for update frequency`);
+  } else if (hasStaticParams) {
+    updateFrequency = 2;
+    detectedPatterns.push('Static params export implies build-time update frequency');
+  } else if (isDynamicRoute) {
+    updateFrequency = 7;
+    detectedPatterns.push('Dynamic route segment without static params implies per-request updates');
+  }
 
   // ── Current Strategy Detection ──
   let currentStrategy: RouteSignals['currentStrategy'] = 'unknown';
