@@ -7,6 +7,12 @@ export default defineConfig({
     include: ['lib/**/*.test.ts'],
     setupFiles: ['./vitest.setup.ts'],
     testTimeout: 30000,
+    coverage: {
+      provider: 'v8',
+      include: ['lib/analyzer/**', 'lib/scorer/**'],
+      exclude: ['lib/auth/**', 'lib/db/**', 'lib/fetcher/**'],
+      reporter: ['text', 'json'],
+    },
   },
   resolve: {
     alias: {
