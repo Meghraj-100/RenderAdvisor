@@ -1,0 +1,376 @@
+{
+  "generated_at": "2026-11-29T07:13:46.797Z",
+  "machine": "win32 x64 node v22.17.0",
+  "split": {
+    "dev": [
+      "blog-starter",
+      "ixartz-boilerplate",
+      "leerob-site",
+      "nextjs-portfolio-starter",
+      "shadcn-next-template"
+    ],
+    "test": [
+      "vercel-platforms",
+      "with-typescript"
+    ]
+  },
+  "dev": {
+    "n": 2,
+    "correct": 2,
+    "accuracy": 1,
+    "accuracy_ci_95": {
+      "lo": 0.34237195288961925,
+      "hi": 1
+    },
+    "per_class": {
+      "SSG": {
+        "precision": 1,
+        "recall": 1,
+        "support": 2
+      }
+    },
+    "macro_precision": 1,
+    "macro_recall": 1,
+    "confusion_matrix": {
+      "SSG": {
+        "SSG": 2,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      },
+      "SSR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      },
+      "ISR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      },
+      "CSR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      }
+    },
+    "class_distribution": {
+      "SSG": 2
+    },
+    "majority_class": "SSG",
+    "majority_baseline": 1,
+    "naive_baseline": 1
+  },
+  "test": {
+    "n": 6,
+    "correct": 4,
+    "accuracy": 0.6666666666666666,
+    "accuracy_ci_95": {
+      "lo": 0.29998832134152864,
+      "hi": 0.9032306674407831
+    },
+    "per_class": {
+      "SSG": {
+        "precision": 0.8,
+        "recall": 1,
+        "support": 4
+      },
+      "SSR": {
+        "precision": null,
+        "recall": 0,
+        "support": 2
+      }
+    },
+    "macro_precision": 0.8,
+    "macro_recall": 0.5,
+    "confusion_matrix": {
+      "SSG": {
+        "SSG": 4,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      },
+      "SSR": {
+        "SSG": 1,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 1
+      },
+      "ISR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      },
+      "CSR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      }
+    },
+    "class_distribution": {
+      "SSG": 4,
+      "SSR": 2
+    },
+    "majority_class": "SSG",
+    "majority_baseline": 0.6666666666666666,
+    "naive_baseline": 0.6666666666666666
+  },
+  "all": {
+    "n": 8,
+    "correct": 6,
+    "accuracy": 0.75,
+    "accuracy_ci_95": {
+      "lo": 0.40926987910258916,
+      "hi": 0.9285223111419724
+    },
+    "per_class": {
+      "SSG": {
+        "precision": 0.8571428571428571,
+        "recall": 1,
+        "support": 6
+      },
+      "SSR": {
+        "precision": null,
+        "recall": 0,
+        "support": 2
+      }
+    },
+    "macro_precision": 0.8571428571428571,
+    "macro_recall": 0.5,
+    "confusion_matrix": {
+      "SSG": {
+        "SSG": 6,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      },
+      "SSR": {
+        "SSG": 1,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 1
+      },
+      "ISR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      },
+      "CSR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      }
+    },
+    "class_distribution": {
+      "SSG": 6,
+      "SSR": 2
+    },
+    "majority_class": "SSG",
+    "majority_baseline": 0.75,
+    "naive_baseline": 0.75
+  },
+  "errors": [],
+  "misclassified": [
+    {
+      "repo_id": "vercel-platforms",
+      "route": "/admin",
+      "filePath": "admin/page.tsx",
+      "actual": "SSR",
+      "predicted": "CSR",
+      "correct": false,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": true,
+        "seo": 0,
+        "interactivity": 0,
+        "patterns": [
+          "Private route path detected: /admin",
+          "Git analysis unavailable in web mode - using default update frequency score",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "vercel-platforms",
+      "route": "/s/[subdomain]",
+      "filePath": "s/[subdomain]/page.tsx",
+      "actual": "SSR",
+      "predicted": "SSG",
+      "correct": false,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "Git analysis unavailable in web mode - using default update frequency score",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    }
+  ],
+  "all_predictions": [
+    {
+      "repo_id": "with-typescript",
+      "route": "/about",
+      "filePath": "about.tsx",
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 9,
+        "interactivity": 0,
+        "patterns": [
+          "Git analysis unavailable in web mode - using default update frequency score",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "with-typescript",
+      "route": "/",
+      "filePath": "index.tsx",
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 10,
+        "interactivity": 0,
+        "patterns": [
+          "Git analysis unavailable in web mode - using default update frequency score",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "with-typescript",
+      "route": "/users",
+      "filePath": "users/index.tsx",
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 1,
+        "auth": false,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "getStaticProps",
+          "Git analysis unavailable in web mode - using default update frequency score"
+        ]
+      }
+    },
+    {
+      "repo_id": "blog-starter",
+      "route": "/",
+      "filePath": "page.tsx",
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 10,
+        "interactivity": 0,
+        "patterns": [
+          "Git analysis unavailable in web mode - using default update frequency score",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "shadcn-next-template",
+      "route": "/",
+      "filePath": "page.tsx",
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 10,
+        "interactivity": 0,
+        "patterns": [
+          "Git analysis unavailable in web mode - using default update frequency score",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "vercel-platforms",
+      "route": "/admin",
+      "filePath": "admin/page.tsx",
+      "actual": "SSR",
+      "predicted": "CSR",
+      "correct": false,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": true,
+        "seo": 0,
+        "interactivity": 0,
+        "patterns": [
+          "Private route path detected: /admin",
+          "Git analysis unavailable in web mode - using default update frequency score",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "vercel-platforms",
+      "route": "/",
+      "filePath": "page.tsx",
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 10,
+        "interactivity": 0,
+        "patterns": [
+          "Git analysis unavailable in web mode - using default update frequency score",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "vercel-platforms",
+      "route": "/s/[subdomain]",
+      "filePath": "s/[subdomain]/page.tsx",
+      "actual": "SSR",
+      "predicted": "SSG",
+      "correct": false,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "Git analysis unavailable in web mode - using default update frequency score",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    }
+  ]
+}

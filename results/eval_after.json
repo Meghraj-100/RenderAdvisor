@@ -1,0 +1,578 @@
+{
+  "generated_at": "2026-11-29T07:16:05.509Z",
+  "machine": "win32 x64 node v22.17.0",
+  "split": {
+    "dev": [
+      "blog-starter",
+      "ixartz-boilerplate",
+      "leerob-site",
+      "nextjs-portfolio-starter",
+      "shadcn-next-template"
+    ],
+    "test": [
+      "vercel-platforms",
+      "with-typescript"
+    ]
+  },
+  "dev": {
+    "n": 9,
+    "correct": 7,
+    "accuracy": 0.7777777777777778,
+    "accuracy_ci_95": {
+      "lo": 0.5555555555555556,
+      "hi": 1
+    },
+    "per_class": {
+      "SSG": {
+        "precision": 1,
+        "recall": 0.75,
+        "support": 4
+      },
+      "SSR": {
+        "precision": 1,
+        "recall": 0.8,
+        "support": 5
+      }
+    },
+    "macro_precision": 1,
+    "macro_recall": 0.775,
+    "confusion_matrix": {
+      "SSG": {
+        "SSG": 3,
+        "SSR": 0,
+        "ISR": 1,
+        "CSR": 0
+      },
+      "SSR": {
+        "SSG": 0,
+        "SSR": 4,
+        "ISR": 1,
+        "CSR": 0
+      },
+      "ISR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      },
+      "CSR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      }
+    },
+    "class_distribution": {
+      "SSR": 5,
+      "SSG": 4
+    },
+    "majority_class": "SSR",
+    "majority_baseline": 0.5555555555555556,
+    "naive_baseline": 0.4444444444444444
+  },
+  "test": {
+    "n": 7,
+    "correct": 6,
+    "accuracy": 0.8571428571428571,
+    "accuracy_ci_95": {
+      "lo": 0.5714285714285714,
+      "hi": 1
+    },
+    "per_class": {
+      "SSG": {
+        "precision": 1,
+        "recall": 1,
+        "support": 5
+      },
+      "SSR": {
+        "precision": 1,
+        "recall": 0.5,
+        "support": 2
+      }
+    },
+    "macro_precision": 1,
+    "macro_recall": 0.75,
+    "confusion_matrix": {
+      "SSG": {
+        "SSG": 5,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      },
+      "SSR": {
+        "SSG": 0,
+        "SSR": 1,
+        "ISR": 1,
+        "CSR": 0
+      },
+      "ISR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      },
+      "CSR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      }
+    },
+    "class_distribution": {
+      "SSG": 5,
+      "SSR": 2
+    },
+    "majority_class": "SSG",
+    "majority_baseline": 0.7142857142857143,
+    "naive_baseline": 0.7142857142857143
+  },
+  "all": {
+    "n": 16,
+    "correct": 13,
+    "accuracy": 0.8125,
+    "accuracy_ci_95": {
+      "lo": 0.625,
+      "hi": 1
+    },
+    "per_class": {
+      "SSG": {
+        "precision": 1,
+        "recall": 0.8888888888888888,
+        "support": 9
+      },
+      "SSR": {
+        "precision": 1,
+        "recall": 0.7142857142857143,
+        "support": 7
+      }
+    },
+    "macro_precision": 1,
+    "macro_recall": 0.8015873015873016,
+    "confusion_matrix": {
+      "SSG": {
+        "SSG": 8,
+        "SSR": 0,
+        "ISR": 1,
+        "CSR": 0
+      },
+      "SSR": {
+        "SSG": 0,
+        "SSR": 5,
+        "ISR": 2,
+        "CSR": 0
+      },
+      "ISR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      },
+      "CSR": {
+        "SSG": 0,
+        "SSR": 0,
+        "ISR": 0,
+        "CSR": 0
+      }
+    },
+    "class_distribution": {
+      "SSR": 7,
+      "SSG": 9
+    },
+    "majority_class": "SSG",
+    "majority_baseline": 0.5625,
+    "naive_baseline": 0.5625
+  },
+  "errors": [],
+  "misclassified": [
+    {
+      "repo_id": "ixartz-boilerplate",
+      "route": "/[locale]/counter",
+      "filePath": "[locale]/(marketing)/counter/page.tsx",
+      "hasGssp": false,
+      "actual": "SSR",
+      "predicted": "ISR",
+      "correct": false,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 8,
+        "auth": false,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "Dynamic route without static params",
+          "Dynamic route segment without static params implies per-request updates",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "ixartz-boilerplate",
+      "route": "/[locale]",
+      "filePath": "[locale]/(marketing)/page.tsx",
+      "hasGssp": false,
+      "actual": "SSG",
+      "predicted": "ISR",
+      "correct": false,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 8,
+        "auth": false,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "Dynamic route without static params",
+          "Dynamic route segment without static params implies per-request updates",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "vercel-platforms",
+      "route": "/s/[subdomain]",
+      "filePath": "s/[subdomain]/page.tsx",
+      "hasGssp": false,
+      "actual": "SSR",
+      "predicted": "ISR",
+      "correct": false,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 8,
+        "auth": false,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "Dynamic route without static params",
+          "Dynamic route segment without static params implies per-request updates",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    }
+  ],
+  "all_predictions": [
+    {
+      "repo_id": "ixartz-boilerplate",
+      "route": "/[locale]/sign-in/[[...sign-in]]",
+      "filePath": "[locale]/(auth)/(center)/sign-in/[[...sign-in]]/page.tsx",
+      "hasGssp": false,
+      "actual": "SSR",
+      "predicted": "SSR",
+      "correct": true,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 8,
+        "auth": true,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "Dynamic route without static params",
+          "Auth import: @clerk/nextjs",
+          "Dynamic route segment without static params implies per-request updates",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "ixartz-boilerplate",
+      "route": "/[locale]/sign-up/[[...sign-up]]",
+      "filePath": "[locale]/(auth)/(center)/sign-up/[[...sign-up]]/page.tsx",
+      "hasGssp": false,
+      "actual": "SSR",
+      "predicted": "SSR",
+      "correct": true,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 8,
+        "auth": true,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "Dynamic route without static params",
+          "Auth import: @clerk/nextjs",
+          "Dynamic route segment without static params implies per-request updates",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "ixartz-boilerplate",
+      "route": "/[locale]/dashboard",
+      "filePath": "[locale]/(auth)/dashboard/page.tsx",
+      "hasGssp": false,
+      "actual": "SSR",
+      "predicted": "SSR",
+      "correct": true,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 8,
+        "auth": true,
+        "seo": 0,
+        "interactivity": 0,
+        "patterns": [
+          "Dynamic route without static params",
+          "Private route path detected: /[locale]/dashboard",
+          "Dynamic route segment without static params implies per-request updates",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "ixartz-boilerplate",
+      "route": "/[locale]/dashboard/user-profile/[[...user-profile]]",
+      "filePath": "[locale]/(auth)/dashboard/user-profile/[[...user-profile]]/page.tsx",
+      "hasGssp": false,
+      "actual": "SSR",
+      "predicted": "SSR",
+      "correct": true,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 8,
+        "auth": true,
+        "seo": 0,
+        "interactivity": 0,
+        "patterns": [
+          "Dynamic route without static params",
+          "Auth import: @clerk/nextjs",
+          "Dynamic route segment without static params implies per-request updates",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "ixartz-boilerplate",
+      "route": "/[locale]/counter",
+      "filePath": "[locale]/(marketing)/counter/page.tsx",
+      "hasGssp": false,
+      "actual": "SSR",
+      "predicted": "ISR",
+      "correct": false,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 8,
+        "auth": false,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "Dynamic route without static params",
+          "Dynamic route segment without static params implies per-request updates",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "ixartz-boilerplate",
+      "route": "/[locale]",
+      "filePath": "[locale]/(marketing)/page.tsx",
+      "hasGssp": false,
+      "actual": "SSG",
+      "predicted": "ISR",
+      "correct": false,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 8,
+        "auth": false,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "Dynamic route without static params",
+          "Dynamic route segment without static params implies per-request updates",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "with-typescript",
+      "route": "/about",
+      "filePath": "about.tsx",
+      "hasGssp": false,
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 9,
+        "interactivity": 0,
+        "patterns": [
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "with-typescript",
+      "route": "/",
+      "filePath": "index.tsx",
+      "hasGssp": false,
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 10,
+        "interactivity": 0,
+        "patterns": [
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "with-typescript",
+      "route": "/users",
+      "filePath": "users/index.tsx",
+      "hasGssp": false,
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 1,
+        "auth": false,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "getStaticProps",
+          "Static params export implies build-time update frequency"
+        ]
+      }
+    },
+    {
+      "repo_id": "with-typescript",
+      "route": "/users/[id]",
+      "filePath": "users/[id].tsx",
+      "hasGssp": false,
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 1,
+        "auth": false,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "getStaticProps",
+          "Static params export implies build-time update frequency"
+        ]
+      }
+    },
+    {
+      "repo_id": "blog-starter",
+      "route": "/",
+      "filePath": "page.tsx",
+      "hasGssp": false,
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 10,
+        "interactivity": 0,
+        "patterns": [
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "blog-starter",
+      "route": "/posts/[slug]",
+      "filePath": "posts/[slug]/page.tsx",
+      "hasGssp": false,
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 8,
+        "interactivity": 0,
+        "patterns": [
+          "Static params export implies build-time update frequency"
+        ]
+      }
+    },
+    {
+      "repo_id": "shadcn-next-template",
+      "route": "/",
+      "filePath": "page.tsx",
+      "hasGssp": false,
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "dev",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 10,
+        "interactivity": 0,
+        "patterns": [
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "vercel-platforms",
+      "route": "/admin",
+      "filePath": "admin/page.tsx",
+      "hasGssp": false,
+      "actual": "SSR",
+      "predicted": "SSR",
+      "correct": true,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": true,
+        "seo": 0,
+        "interactivity": 0,
+        "patterns": [
+          "Private route path detected: /admin",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "vercel-platforms",
+      "route": "/",
+      "filePath": "page.tsx",
+      "hasGssp": false,
+      "actual": "SSG",
+      "predicted": "SSG",
+      "correct": true,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 0,
+        "auth": false,
+        "seo": 10,
+        "interactivity": 0,
+        "patterns": [
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    },
+    {
+      "repo_id": "vercel-platforms",
+      "route": "/s/[subdomain]",
+      "filePath": "s/[subdomain]/page.tsx",
+      "hasGssp": false,
+      "actual": "SSR",
+      "predicted": "ISR",
+      "correct": false,
+      "set": "test",
+      "signals": {
+        "dataFreshness": 8,
+        "auth": false,
+        "seo": 6,
+        "interactivity": 0,
+        "patterns": [
+          "Dynamic route without static params",
+          "Dynamic route segment without static params implies per-request updates",
+          "App Router server component - SSG by default (no dynamic markers detected)"
+        ]
+      }
+    }
+  ]
+}

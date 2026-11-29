@@ -1,0 +1,253 @@
+{
+  "generated_at": "2026-11-29T07:16:07.872Z",
+  "machine": {
+    "platform": "win32",
+    "arch": "x64",
+    "cpus": "13th Gen Intel(R) Core(TM) i7-13620H",
+    "node": "v22.17.0",
+    "total_ram": "16GB"
+  },
+  "total_files": 19,
+  "repos": [
+    {
+      "repo_id": "ixartz-boilerplate",
+      "router": "app",
+      "file_count": 9,
+      "cold_total_ms": 37.86,
+      "cold_per_route": {
+        "n": 9,
+        "mean": 4.206,
+        "median": 2.818,
+        "p95": 16.639,
+        "max": 16.639,
+        "min": 1.412
+      },
+      "parse_per_file": {
+        "n": 9,
+        "mean": 3.955,
+        "median": 2.69,
+        "p95": 15.847,
+        "max": 15.847,
+        "min": 1.356
+      },
+      "signal_per_route": {
+        "n": 9,
+        "mean": 0.198,
+        "median": 0.152,
+        "p95": 0.567,
+        "max": 0.567,
+        "min": 0.04
+      },
+      "decision_per_route": {
+        "n": 9,
+        "mean": 0.053,
+        "median": 0.021,
+        "p95": 0.225,
+        "max": 0.225,
+        "min": 0.015
+      },
+      "warm_per_route": {
+        "n": 27,
+        "mean": 1.388,
+        "median": 1.175,
+        "p95": 2.847,
+        "max": 4.528,
+        "min": 0.337
+      }
+    },
+    {
+      "repo_id": "leerob-site",
+      "skipped": true,
+      "reason": "no route files found"
+    },
+    {
+      "repo_id": "nextjs-portfolio-starter",
+      "skipped": true,
+      "reason": "no route files found"
+    },
+    {
+      "repo_id": "with-typescript",
+      "router": "pages",
+      "file_count": 4,
+      "cold_total_ms": 4.1,
+      "cold_per_route": {
+        "n": 4,
+        "mean": 1.021,
+        "median": 0.536,
+        "p95": 2.06,
+        "max": 2.06,
+        "min": 0.301
+      },
+      "parse_per_file": {
+        "n": 4,
+        "mean": 0.967,
+        "median": 0.495,
+        "p95": 1.993,
+        "max": 1.993,
+        "min": 0.263
+      },
+      "signal_per_route": {
+        "n": 4,
+        "mean": 0.041,
+        "median": 0.033,
+        "p95": 0.054,
+        "max": 0.054,
+        "min": 0.033
+      },
+      "decision_per_route": {
+        "n": 4,
+        "mean": 0.014,
+        "median": 0.008,
+        "p95": 0.029,
+        "max": 0.029,
+        "min": 0.005
+      },
+      "warm_per_route": {
+        "n": 12,
+        "mean": 0.827,
+        "median": 0.429,
+        "p95": 1.911,
+        "max": 1.911,
+        "min": 0.326
+      }
+    },
+    {
+      "repo_id": "blog-starter",
+      "router": "app",
+      "file_count": 2,
+      "cold_total_ms": 2.25,
+      "cold_per_route": {
+        "n": 2,
+        "mean": 1.125,
+        "median": 0.716,
+        "p95": 1.535,
+        "max": 1.535,
+        "min": 0.716
+      },
+      "parse_per_file": {
+        "n": 2,
+        "mean": 1.058,
+        "median": 0.668,
+        "p95": 1.448,
+        "max": 1.448,
+        "min": 0.668
+      },
+      "signal_per_route": {
+        "n": 2,
+        "mean": 0.061,
+        "median": 0.042,
+        "p95": 0.081,
+        "max": 0.081,
+        "min": 0.042
+      },
+      "decision_per_route": {
+        "n": 2,
+        "mean": 0.007,
+        "median": 0.006,
+        "p95": 0.007,
+        "max": 0.007,
+        "min": 0.006
+      },
+      "warm_per_route": {
+        "n": 6,
+        "mean": 0.8,
+        "median": 0.51,
+        "p95": 1.146,
+        "max": 1.146,
+        "min": 0.459
+      }
+    },
+    {
+      "repo_id": "shadcn-next-template",
+      "router": "app",
+      "file_count": 1,
+      "cold_total_ms": 0.6,
+      "cold_per_route": {
+        "n": 1,
+        "mean": 0.597,
+        "median": 0.597,
+        "p95": 0.597,
+        "max": 0.597,
+        "min": 0.597
+      },
+      "parse_per_file": {
+        "n": 1,
+        "mean": 0.541,
+        "median": 0.541,
+        "p95": 0.541,
+        "max": 0.541,
+        "min": 0.541
+      },
+      "signal_per_route": {
+        "n": 1,
+        "mean": 0.047,
+        "median": 0.047,
+        "p95": 0.047,
+        "max": 0.047,
+        "min": 0.047
+      },
+      "decision_per_route": {
+        "n": 1,
+        "mean": 0.01,
+        "median": 0.01,
+        "p95": 0.01,
+        "max": 0.01,
+        "min": 0.01
+      },
+      "warm_per_route": {
+        "n": 3,
+        "mean": 0.43,
+        "median": 0.428,
+        "p95": 0.437,
+        "max": 0.437,
+        "min": 0.424
+      }
+    },
+    {
+      "repo_id": "vercel-platforms",
+      "router": "app",
+      "file_count": 3,
+      "cold_total_ms": 2.2,
+      "cold_per_route": {
+        "n": 3,
+        "mean": 0.732,
+        "median": 0.53,
+        "p95": 1.25,
+        "max": 1.25,
+        "min": 0.416
+      },
+      "parse_per_file": {
+        "n": 3,
+        "mean": 0.678,
+        "median": 0.48,
+        "p95": 1.181,
+        "max": 1.181,
+        "min": 0.372
+      },
+      "signal_per_route": {
+        "n": 3,
+        "mean": 0.046,
+        "median": 0.04,
+        "p95": 0.059,
+        "max": 0.059,
+        "min": 0.039
+      },
+      "decision_per_route": {
+        "n": 3,
+        "mean": 0.008,
+        "median": 0.01,
+        "p95": 0.01,
+        "max": 0.01,
+        "min": 0.005
+      },
+      "warm_per_route": {
+        "n": 9,
+        "mean": 1.032,
+        "median": 0.395,
+        "p95": 5.368,
+        "max": 5.368,
+        "min": 0.285
+      }
+    }
+  ]
+}
