@@ -1,6 +1,7 @@
+import { NextResponse } from 'next/server';
 import { registerUserSchema } from '@/lib/auth/schemas';
-import { registerUser } from '@/lib/auth/user.service';
-import { handleAuthError, jsonSuccess } from '@/lib/auth/http';
+import { loginUser, registerUser } from '@/lib/auth/user.service';
+import { handleAuthError, jsonSuccess, setAuthCookies } from '@/lib/auth/http';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -17,8 +18,12 @@ export async function POST(req: Request) {
     }
 
     const { name, email, password } = parsed.data;
-    const user = await registerUser(name, email, password);
-    return jsonSuccess(user, 201, 'User registered successfully');
+    await registerUser(name, email, password);
+
+    const deviceName = req.headers.get('user-agent') ?? undefined;
+    const { user, accessToken, refreshToken } = await loginUser(email, password, deviceName);
+    const response = jsonSuccess(user, 201, 'User registered successfully');
+    return setAuthCookies(response as NextResponse, accessToken, refreshToken);
   } catch (error) {
     return handleAuthError(error);
   }

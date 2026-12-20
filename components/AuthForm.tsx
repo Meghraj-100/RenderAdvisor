@@ -56,13 +56,8 @@ export default function AuthForm({ mode }: AuthFormProps) {
         throw new Error(json?.message || 'Request failed');
       }
 
-      if (mode === 'register') {
-        router.push('/login?registered=1');
-      } else {
-        const from = searchParams.get('from') || '/';
-        router.push(from);
-      }
-      router.refresh();
+      const from = searchParams.get('from') || '/';
+      window.location.assign(from);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Something went wrong');
     } finally {

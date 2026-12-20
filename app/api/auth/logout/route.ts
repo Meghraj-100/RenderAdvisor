@@ -9,7 +9,11 @@ export const dynamic = 'force-dynamic';
 export async function POST() {
   const rawRefreshToken = cookies().get('refreshToken')?.value;
   if (rawRefreshToken) {
-    await logoutUser(rawRefreshToken);
+    try {
+      await logoutUser(rawRefreshToken);
+    } catch (error) {
+      console.error('Logout DB revocation error:', error);
+    }
   }
 
   const response = jsonMessage('Logged out successfully');
